@@ -2,6 +2,8 @@
 
 **Status: in progress.** Ready: policy handbook, benchmark questions, simulated pilot data, SQL analysis with results, as-is and to-be process maps, user stories and requirements, and the prompt library. Not built yet: the AI assistant itself, the hand-off automation, the Power BI dashboard, the AI tool benchmark scores and user testing. Step-by-step build guides for those are in [`docs/`](docs/).
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Why this project
 
 My [Cabin Pressure](https://github.com/Salil360-cyber/Cabin-Pressure-Airline-Satisfaction-Research) analysis of 129,880 real airline passenger survey responses found that:
